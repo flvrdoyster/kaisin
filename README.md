@@ -33,5 +33,5 @@ This project exists solely for non-commercial preservation. If you are a rights 
 
 - `manifest.webmanifest`와 `icons/`로 설치할 수 있는 웹 앱이며 `display`는 `standalone`이다. `name`은 페이지 제목에서 " : atah.io"를 뗀 것, 색은 페이지 바탕색(`#000000`)과 같다.
 - 아이콘은 32px 도트 원본을 정수 배율 최근접 확대로 만들었다. `icon-192`는 6배, `icon-512`는 16배이고 투명 배경이다. `icon-maskable-192`는 3배(96px), `icon-maskable-512`는 9배(288px)를 가운데 두고 둘레를 `#000000`으로 채웠다. `apple-touch-icon`은 180px 불투명 이미지에 5배(160px)를 가운데 둔 것이다.
-- 설치 링크("홈 화면에 추가")는 이 레포에 코드가 없다. manifest를 연결해 두면 공유 `atah.io/footer.js`가 푸터 © 줄 위에 그린다. 표시 조건과 스타일은 ataho 레포 `NOTES.md`의 공유 푸터 항목.
+- 설치 링크("홈 화면에 추가")는 이 레포에 코드가 없다. manifest를 연결해 두면 공유 `atah.io/footer.js`가 푸터 © 줄 위에 그린다. 표시 조건과 스타일은 ataho 레포 `NOTES.md`의 공유 푸터 항목. 높이 560px 이하 화면(가로)에서는 게임 화면을 가리지 않게 크레딧과 함께 설치 줄도 숨긴다. 푸터는 터치 조작 레이어(`.touch`)보다 위에 두어 링크를 누를 수 있고, 링크 밖의 터치는 그대로 조작으로 간다.
 - 서비스 워커는 없다. 오프라인 실행은 지원하지 않는다.

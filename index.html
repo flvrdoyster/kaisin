@@ -89,10 +89,10 @@
       .touch-title { right: calc(max(env(safe-area-inset-right), 0px) + var(--edge) + 48px); }
       #status { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); max-width: 90vw; text-align: center; pointer-events: none; }
       @media (orientation: portrait) { #status { top: calc(max(env(safe-area-inset-top), 0px) + 64px + min(75vw, 90vh) / 2); } }
-      #footer { position: fixed; left: 0; right: 0; bottom: calc(max(env(safe-area-inset-bottom), 0px) + 4px); z-index: 1; text-align: center; font-size: 0.75em; line-height: 1.15; color: rgba(204, 204, 204, 0.5); white-space: nowrap; pointer-events: none; }
+      #footer { position: fixed; left: 0; right: 0; bottom: calc(max(env(safe-area-inset-bottom), 0px) + 4px); z-index: 11; text-align: center; font-size: 0.75em; line-height: 1.15; color: rgba(204, 204, 204, 0.5); white-space: nowrap; pointer-events: none; }
       #footer p { margin: 0; }
       #footer a { color: inherit; pointer-events: auto; }
-      @media (max-height: 560px) { #footer .footer-credits { display: none; } }
+      @media (max-height: 560px) { #footer .footer-credits, html body #footer p#install-row, html body #footer p#install-hint { display: none; } }
       @media (orientation: portrait) { #footer { bottom: auto; top: calc(max(env(safe-area-inset-top), 0px) + 64px + min(75vw, 90vh) + 10px); } }
     </style>
   </head>
